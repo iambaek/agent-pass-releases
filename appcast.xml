@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>AgentPass</title>
+    <item>
+      <title>26.12.3</title>
+      <pubDate>Wed, 23 Dec 2026 12:01:28 +0000</pubDate>
+      <sparkle:version>26.12.3</sparkle:version>
+      <sparkle:shortVersionString>26.12.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/iambaek/agent-pass-releases/releases/download/v26.12.3/AgentPass-26.12.3.zip" length="2495102" type="application/octet-stream" sparkle:edSignature="pfu2+C5upIQzSCRM4a7ebtvEpSRIX56as/aazTT2+jIaoARQZ3+eyPywIvZQhWrfIrCLUMaDdJvqOEQUU6T8DQ=="/>
+    </item>
+  </channel>
+</rss>
