@@ -3,6 +3,14 @@
   <channel>
     <title>AgentPass</title>
     <item>
+      <title>26.12.12</title>
+      <pubDate>Wed, 30 Dec 2026 03:19:32 +0000</pubDate>
+      <sparkle:version>26.12.12</sparkle:version>
+      <sparkle:shortVersionString>26.12.12</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/iambaek/agent-pass-releases/releases/download/v26.12.12/AgentPass-26.12.12.zip" length="5936415" type="application/octet-stream" sparkle:edSignature="Dmx0pz3REnFc82Tw1vv8MCzhXh+kk78P+9BoV+BLXwAMqR6INNgbkFkedMwTCd5rEUCOnMqDSY17UtnrxD+zCw=="/>
+    </item>
+    <item>
       <title>26.12.11</title>
       <pubDate>Tue, 29 Dec 2026 07:12:13 +0000</pubDate>
       <sparkle:version>26.12.11</sparkle:version>
